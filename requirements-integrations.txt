@@ -1,0 +1,3 @@
+# Versions independently exercised with Python 3.12.
+qdrant-client==1.21.0
+langgraph==1.3.6

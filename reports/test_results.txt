@@ -1,0 +1,37 @@
+Verified execution: Python 3.12.16; Qdrant Client 1.21.0; LangGraph 1.3.6
+Command: LANGSMITH_TRACING=false python -m unittest discover -s tests -v
+All integrations exercised, no model API calls.
+
+test_deduplication_and_nonempty (test_portfolio.CrewTests.test_deduplication_and_nonempty) ... ok
+test_guard_stops_unknown_topic (test_portfolio.CrewTests.test_guard_stops_unknown_topic) ... ok
+test_invalid_attempt_limit (test_portfolio.CrewTests.test_invalid_attempt_limit) ... ok
+test_review_rejects_cross_topic_citation (test_portfolio.CrewTests.test_review_rejects_cross_topic_citation) ... ok
+test_revision_recovers_injected_omission (test_portfolio.CrewTests.test_revision_recovers_injected_omission) ... ok
+test_simple_crew_and_baseline (test_portfolio.CrewTests.test_simple_crew_and_baseline) ... ok
+test_cli_writes_report_and_export (test_portfolio.EndToEndTests.test_cli_writes_report_and_export) ... ok
+test_empty_index_abstains (test_portfolio.GroundingTests.test_empty_index_abstains) ... ok
+test_fake_citation_and_modified_claim_rejected (test_portfolio.GroundingTests.test_fake_citation_and_modified_claim_rejected) ... ok
+test_goldens_and_report (test_portfolio.GroundingTests.test_goldens_and_report) ... ok
+test_literal_citation_valid (test_portfolio.GroundingTests.test_literal_citation_valid) ... ok
+test_threshold_validation (test_portfolio.GroundingTests.test_threshold_validation) ... ok
+test_unsupported_abstains (test_portfolio.GroundingTests.test_unsupported_abstains) ... ok
+test_embedded_qdrant (test_portfolio.OptionalIntegrationTests.test_embedded_qdrant) ... ok
+test_real_langgraph_graph (test_portfolio.OptionalIntegrationTests.test_real_langgraph_graph) ... ok
+test_all_strategies_generate_schema (test_portfolio.PromptTests.test_all_strategies_generate_schema) ... ok
+test_bad_provider_yields_zero (test_portfolio.PromptTests.test_bad_provider_yields_zero) ... ok
+test_offline_golden_records (test_portfolio.PromptTests.test_offline_golden_records) ... ok
+test_rejects_bad_json_schema_and_types (test_portfolio.PromptTests.test_rejects_bad_json_schema_and_types) ... ok
+test_unknown_strategy (test_portfolio.PromptTests.test_unknown_strategy) ... ok
+test_zero_not_missing (test_portfolio.PromptTests.test_zero_not_missing) ... ok
+test_chunk_lineage_unique (test_portfolio.RetrievalTests.test_chunk_lineage_unique) ... ok
+test_cosine_dimension_guard (test_portfolio.RetrievalTests.test_cosine_dimension_guard) ... ok
+test_embedding_stable_normalized (test_portfolio.RetrievalTests.test_embedding_stable_normalized) ... ok
+test_empty_embedding (test_portfolio.RetrievalTests.test_empty_embedding) ... ok
+test_empty_index (test_portfolio.RetrievalTests.test_empty_index) ... ok
+test_index_top_source_and_order (test_portfolio.RetrievalTests.test_index_top_source_and_order) ... ok
+test_k_guard (test_portfolio.RetrievalTests.test_k_guard) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.782s
+
+OK
