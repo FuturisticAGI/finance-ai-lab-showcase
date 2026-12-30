@@ -35,3 +35,8 @@ test_k_guard (test_portfolio.RetrievalTests.test_k_guard) ... ok
 Ran 28 tests in 1.782s
 
 OK
+
+
+Dependency vulnerability audit (2026-12-30): pip-audit examined the isolated, installed integration dependency set. 46 packages checked, 0 skipped, 0 known vulnerabilities reported. This is a point-in-time advisory check, not a security guarantee.
+Clean-source export: all 28 tests passed independently; both evaluation reports reproduced byte-for-byte.
+Notebook: nbformat schema validated; all 5 code cells executed sequentially in Python. Environment socket restrictions prevented a live Jupyter kernel run.
